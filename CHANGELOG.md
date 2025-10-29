@@ -49,3 +49,8 @@ Todas as alterações significativas neste projeto são documentadas aqui, segui
 - Compressão de imagens com ferramentas externas (TinyPNG, Squoosh)
 - Documentação técnica completa no README.md
 - Changelog estruturado com histórico de entregas
+
+
+## [1.4.1] - 2025-10-29
+### Adicionado
+-Adicionado imagens
